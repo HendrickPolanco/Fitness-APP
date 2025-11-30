@@ -1,0 +1,22 @@
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Transformed by: SVG Repo Mixer Tools -->
+<svg fill="#2d3748" width="202px" height="202px" viewBox="0 0 24.00 24.00" id="date-alt-calender" data-name="Flat Line" xmlns="http://www.w3.org/2000/svg" class="icon flat-line" stroke="#2d3748">
+
+<g id="SVGRepo_bgCarrier" stroke-width="0"/>
+
+<g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"/>
+
+<g id="SVGRepo_iconCarrier">
+
+<circle id="secondary" cx="12" cy="15" r="6" style="fill: #fff2ca9bc; stroke-width:1.128;"/>
+
+<path id="primary" d="M7.54,19H4a1,1,0,0,1-1-1V5A1,1,0,0,1,4,4H20a1,1,0,0,1,1,1V18a1,1,0,0,1-1,1H16.46" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width:1.128;"/>
+
+<polyline id="primary-2" data-name="primary" points="12 13 14 13 13 17" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width:1.128;"/>
+
+<path id="primary-3" data-name="primary" d="M12,9a6,6,0,1,0,6,6A6,6,0,0,0,12,9ZM3,9H21M16,3V6M8,3V6m2,11V13" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width:1.128;"/>
+
+</g>
+
+</svg>

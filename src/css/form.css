@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@tailwind/preflight;
+@tailwind utilities;
+
+
+.labelFromInput{
+    @apply flex justify-between flex-row
+
+    
+}
+.labelFromInput span{
+    @apply font-bold 
+    }
+
+    .labelFromInput input{
+        @apply  border-2 rounded-sm
+        w-2/5
+        }
+        .selectorGoalContainer{
+            @apply flex flex-col gap-1.5
+        }
+    
+.labelFromInputChangeOption{
+    @apply flex justify-between flex-row
+
+}
+.labelFromInputChangeOption span{
+    @apply font-bold flex items-center gap-3
+    }
+    .labelFromInputChangeOption .inputFeet{
+        @apply  border-2 rounded-sm
+        w-12
+        }
+
+    .btnFromInput {
+        
+        @apply flex bg-gray-800 shadow-gray-900 shadow-xl text-white rounded-sm 
+        pl-2 pr-2 border-1 border-white 
+         transition duration-300 ease-in-out
+         rounded-2xl  w-fit
+         cursor-pointer
+      }
+      .btnFromInput:hover{
+       @apply  scale-[1.05]
+      }
+      .btnFromInput:active{
+        @apply scale-[0.85]
+      }
+
+
+.labelFromInputChangeOption .DivInputChangeOption{
+    @apply flex 
+}
+
+.selectorGoalContainer p {
+    @apply bg-white text-gray-900 p-2 
+    rounded-xl mb-1.5
+    
+    transition duration-200 ease-in-out
+    cursor-pointer
+
+}
+
+.selectorGoalContainer p:hover {
+    @apply  scale-[1.1]
+
+}
+.selectorGoalContainer p:active{
+    @apply scale-[0.90]
+  }
+
+.btnfromScanner {
+    
+    @apply bg-gray-800 shadow-gray-900 shadow-xl text-white rounded-sm p-2 border-1 border-white 
+     rounded-2xl  w-fit
+     cursor-pointer
+  }
+ 

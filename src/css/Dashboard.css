@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+
+
+
+@tailwind/preflight;
+@tailwind utilities;
+
+@layer utilities{
+    .content{
+        @apply 
+          flex flex-col
+          justify-between
+          pt-2 pl-4 pr-4
+            
+          w-full
+          h-full
+          items-center
+
+          /* bg-amber-200 */
+      }
+
+      /* .macro { } */
+      /* w-[clamp(8.5rem,30vw,10rem)] h-[clamp(8rem,30vw,10rem)] */
+
+   
+      .macroDetauls{
+
+      }
+      .macroDetauls .nameMacro{
+        @apply flex
+      }
+      .macroDetauls .nameMacro img{
+        @apply h-6
+      }
+
+      .progressBar{
+        @apply rounded-2xl w-full text-white bg-gray-900
+        relative h-6 
+        
+      }
+      .progressBarDinamic{
+        @apply  max-w-full rounded-2xl 
+        inset-y-0 left-0 h-full transition-[width] transform duration-300 ease-in-out
+      }
+      .detaulsProgress{
+        @apply absolute inset-0 z-10 pl-3
+      }
+
+      /* hydration */
+      .contentHydrationSection{
+        @apply w-full h-fit flex flex-col gap-1.5
+        rounded-xl p-3 text-white bg-gray-800 
+        shadow-gray-900 shadow-xl/40
+      }
+
+      .contentWaterBottle{
+        @apply flex justify-start flex-row flex-wrap
+        
+       
+      }
+      .imgWaterbottle{
+        @apply h-14
+      }
+     .menu{
+        @apply w-3xs h-auto rounded-b-2xl     flex flex-col 
+        absolute top-21 ml-24  p-5  
+        bg-gray-700 text-white gap-3.5
+        z-21 transition-all ease-in duration-300 shadow-2xl shadow-gray-900
+     }
+    #btn{
+        @apply text-lg
+       flex flex-row gap-3  flex-col  border-b-1
+       items-center 
+       transition-all ease-in-out duration-200
+       cursor-pointer
+
+    }
+   
+    #btn img{
+        @apply h-10
+    }
+
+   
+    #btn:hover{
+     @apply  scale-[1.05]
+    }
+    #btn:active{
+      @apply scale-[0.85]
+    }
+}
+
+

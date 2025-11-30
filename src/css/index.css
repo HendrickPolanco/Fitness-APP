@@ -1,0 +1,70 @@
+
+@import "tailwindcss";
+@import './sliderStep.css';
+@import './Dashboard.css';
+@import './form.css';
+
+@tailwind/preflight;
+@tailwind utilities;
+
+
+.bg-gradient {
+  @apply bg-gray-300 min-h-screen flex items-center justify-center p-4 text-white;
+  /* bg-gradient-to-br from-slate-900 via-gray-900 to-slate-800  */
+}
+
+@layer utilities {
+
+  .button-content{
+
+    @apply 
+    
+    flex
+    justify-between
+    w-70
+    h-10
+
+  }
+  .btn{
+    @apply
+    border-2
+    border-blue-950
+    rounded-2xl
+    
+     bg-white
+     w-15
+     text-blue-950
+     transition duration-300 ease-in-out
+     cursor-pointer
+  }
+
+  .btn:hover{
+    @apply border-gray-950 scale-[1.2]
+    cursor-pointer
+  }
+  .btn:active{
+    @apply scale-[0.85]
+  }
+
+  .btnfromScanner {
+    
+    @apply bg-gray-800 shadow-gray-900 shadow-xl text-white rounded-sm p-2 border-1 border-white 
+     transition duration-300 ease-in-out
+     rounded-2xl  w-fit
+     cursor-pointer
+  }
+  .btnfromScanner:hover{
+   @apply  scale-[1.1]
+  }
+  .btnfromScanner:active{
+    @apply scale-[0.85]
+  }
+
+  .textPresentation{
+    @apply
+    
+   
+    text-6xl wrap-break-word font-bold
+  }
+  
+}

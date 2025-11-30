@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@tailwind/preflight;
+@tailwind utilities;
+
+/* .bg-gradient {
+  @apply bg-gradient-to-br from-slate-900 via-gray-900 to-slate-800 min-h-screen flex items-center justify-center p-4 text-white;
+} */
+
+@layer utilities {
+  .sliderStepStyle{
+          
+    @apply 
+
+    w-full mx-auto max-w-sm
+    h-full
+
+    /* border */
+    rounded-3xl
+        bg-gray-700
+        shadow-2xl
+        shadow-gray-950
+      /* bg-yellow-50 */
+      /* rounded-full */
+       
+    
+  }
+
+  .stepStyle{
+    @apply 
+      flex flex-col
+      justify-center
+      p-3
+      w-full
+      h-full
+      items-center
+      text-white
+      /* bg-amber-200 */
+  }
+
+  /* @keyframes fade-in {
+    from { opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+  } */
+
+}
+
