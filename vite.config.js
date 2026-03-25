@@ -21,7 +21,7 @@ export default defineConfig({
       },
     }, server: {
       host: true,           // escucha en 0.0.0.0 (todas las interfaces)
-      port: 5173,           // opcional, fija puerto
+      port: 5180,           // opcional, fija puerto
       // opcional: si vas a usar túnel HTTPS y quieres HMR
       // hmr: { protocol: 'wss', clientPort: 443 }
     }
